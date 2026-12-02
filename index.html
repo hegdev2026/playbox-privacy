@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayBox Privacy Policy</title>
+<meta name="description" content="How the PlayBox offline games app handles your information.">
+<meta name="theme-color" content="#E8445A">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#F4F3EF;--card:#fff;--fg:#121212;--muted:#55534E;--border:#E5E2DA;
+  --primary:#D2345F;--primary-soft:#FDE6EA;--hero-a:#F45A44;--hero-b:#D92A6E;--on-hero:#fff;
+  --shadow:0 1px 2px rgba(18,18,18,.06),0 8px 24px rgba(18,18,18,.06);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0B0B0D;--card:#141417;--fg:#F2F1EE;--muted:#A8A6A0;--border:#26262B;
+  --primary:#FF7A93;--primary-soft:#3A1822;--hero-a:#C2412F;--hero-b:#A8215A;--on-hero:#F5F3FF;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--primary)} a:focus-visible,summary:focus-visible{outline:3px solid var(--primary);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--card);padding:8px 12px;border-radius:8px;z-index:20}
+.skip:focus{left:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--card) 88%,transparent);
+  backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--border)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.logo{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:#fff}
+.logo img{width:34px;height:34px;border-radius:10px;display:block}
+.brand{font-weight:700;letter-spacing:-.01em}
+.tag{margin-left:auto;font-size:.8rem;color:var(--muted);border:1px solid var(--border);
+  padding:4px 10px;border-radius:999px}
+.hero{background:linear-gradient(135deg,var(--hero-a),var(--hero-b));color:var(--on-hero);
+  padding:56px 0 72px}
+.hero h1{margin:0 0 12px;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.15;letter-spacing:-.02em}
+.hero p.lead{margin:0;max-width:640px;font-size:1.1rem;opacity:.92}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{font-size:.82rem;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.28)}
+.hls{list-style:none;margin:-40px auto 0;padding:0 20px;max-width:1040px;display:grid;gap:14px;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.hl{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--border);
+  border-radius:16px;padding:16px;box-shadow:var(--shadow)}
+.hl svg{flex:none;width:40px;height:40px;padding:9px;border-radius:12px;background:var(--primary-soft);fill:var(--primary)}
+.hl strong{display:block;line-height:1.3} .hl span{display:block;color:var(--muted);font-size:.92rem;margin-top:2px}
+.layout{display:grid;gap:32px;margin:40px auto 24px;padding:0 20px;max-width:1040px}
+@media(min-width:900px){.layout{grid-template-columns:250px 1fr;align-items:start}}
+nav.toc{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+@media(min-width:900px){nav.toc{position:sticky;top:80px}}
+nav.toc summary{cursor:pointer;font-weight:600;list-style:none;padding:4px 6px}
+nav.toc summary::-webkit-details-marker{display:none}
+nav.toc ol{list-style:none;margin:8px 0 0;padding:0}
+nav.toc a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:10px;text-decoration:none;
+  color:var(--fg);font-size:.93rem}
+nav.toc a:hover{background:var(--primary-soft)}
+nav.toc a span{flex:none;width:22px;text-align:right;color:var(--primary);font-weight:700}
+@media(min-width:900px){nav.toc details{pointer-events:none}nav.toc summary{pointer-events:none}}
+.secs{display:grid;gap:14px}
+.sec{display:flex;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:20px;box-shadow:var(--shadow)}
+.num{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--primary-soft);color:var(--primary);font-weight:700}
+.sec h2{margin:2px 0 6px;font-size:1.12rem;letter-spacing:-.01em}
+.sec p{margin:0;color:var(--muted)}
+.sec h3{margin:16px 0 6px;font-size:.98rem}
+.src{margin:0;padding-left:18px;color:var(--muted)}
+.src li{margin:4px 0}
+.src .host{font-size:.85rem;color:var(--muted)}
+
+.contact{margin-top:6px;border-radius:16px;padding:22px;color:var(--on-hero);
+  background:linear-gradient(135deg,var(--hero-a),var(--hero-b))}
+.contact h2{margin:0 0 6px;font-size:1.15rem} .contact p{margin:0;opacity:.95}
+.contact a{color:inherit;font-weight:600}
+footer{max-width:1040px;margin:12px auto 48px;padding:0 20px;color:var(--muted);font-size:.88rem;
+  display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media print{header.bar,nav.toc,.hls{display:none}.hero{background:none;color:#000;padding:0}
+  .sec,.hl{box-shadow:none;break-inside:avoid}body{background:#fff}}
+.sec p+p{margin-top:10px}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="bar"><div class="wrap">
+  <span class="logo"><img src="assets/icon.png" alt="" width="34" height="34"></span>
+  <span class="brand">PlayBox</span>
+  <span class="tag">Privacy Policy</span>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Your privacy, in plain words</h1>
+  <p class="lead">PlayBox is built so you can play with friends without giving up your data. No account, no server: your games and stats stay on your device. This policy explains what the app handles and why.</p>
+  <div class="meta"><span class="chip">Last updated 2 December 2026</span><span class="chip">Applies to the PlayBox Android app</span></div>
+</div></section>
+
+<ul class="hls" aria-label="Privacy at a glance">
+<li class="hl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm5 17.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg><div><strong>Stays on your device</strong><span>Your name, stats, achievements and history are stored only on your phone.</span></div></li>
+<li class="hl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9zm0 2c-4.4 0-8 2-8 4.5V21h16v-2.5c0-2.5-3.6-4.5-8-4.5z"/></svg><div><strong>No account</strong><span>No sign-in, no profile, no PlayBox server.</span></div></li>
+<li class="hl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5l-9-4zm-1 15-4-4 1.4-1.4L11 13.2l5.6-5.6L18 9l-7 7z"/></svg><div><strong>Private nearby play</strong><span>Phones talk directly over your Wi-Fi, encrypted, and the host approves who joins.</span></div></li>
+<li class="hl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM4 12a8 8 0 0 1 12.9-6.3L5.7 16.9A7.96 7.96 0 0 1 4 12zm8 8a7.96 7.96 0 0 1-4.9-1.7L18.3 7.1A8 8 0 0 1 12 20z"/></svg><div><strong>Free, with fair ads</strong><span>Ads from Google keep it free. Never during a match, never based on your games.</span></div></li>
+</ul>
+
+<main id="content" class="layout">
+  <nav class="toc" aria-label="Contents"><details open><summary>Contents</summary><ol>
+<li><a href="#s1-summary"><span>1</span>Summary</a></li>
+<li><a href="#s2-what-the-app-handles"><span>2</span>What the app handles</a></li>
+<li><a href="#s3-how-it-is-used"><span>3</span>How it is used</a></li>
+<li><a href="#s4-where-it-is-stored"><span>4</span>Where it is stored</a></li>
+<li><a href="#s5-nearby-play"><span>5</span>Nearby play</a></li>
+<li><a href="#s6-crash-reports"><span>6</span>Crash reports</a></li>
+<li><a href="#s7-advertising"><span>7</span>Advertising</a></li>
+<li><a href="#s8-permissions"><span>8</span>Permissions</a></li>
+<li><a href="#s9-security"><span>9</span>Security</a></li>
+<li><a href="#s10-sharing-and-backups"><span>10</span>Sharing and backups</a></li>
+<li><a href="#s11-deleting-your-data"><span>11</span>Deleting your data</a></li>
+<li><a href="#s12-children"><span>12</span>Children</a></li>
+<li><a href="#s13-changes-to-this-policy"><span>13</span>Changes to this policy</a></li>
+  </ol></details></nav>
+  <div>
+    <div class="secs">
+<section class="sec" id="s1-summary" aria-labelledby="h-1">
+  <div class="num" aria-hidden="true">1</div>
+  <div class="body"><h2 id="h-1">Summary</h2><p>PlayBox (&quot;the app&quot;) is a collection of offline party, board and arcade games built by Hegdev. There is no account, no sign-in and no PlayBox server. Your name, stats and match history stay on your device. The app is free and shows ads from Google (see Advertising). If the app crashes, an anonymous crash report is sent to Google Firebase Crashlytics so we can fix the bug, and you can turn this off (see Crash reports). The app uses no analytics service.</p></div>
+</section>
+<section class="sec" id="s2-what-the-app-handles" aria-labelledby="h-2">
+  <div class="num" aria-hidden="true">2</div>
+  <div class="body"><h2 id="h-2">What the app handles</h2><p>The display name and avatar you choose, your settings (theme, sound, haptics and similar), your statistics, achievements, unlocked skins and match history. During nearby play, the game moves and display names of the players in the room. If crash reports are on, technical details of a crash (see Crash reports).</p></div>
+</section>
+<section class="sec" id="s3-how-it-is-used" aria-labelledby="h-3">
+  <div class="num" aria-hidden="true">3</div>
+  <div class="body"><h2 id="h-3">How it is used</h2><p>This information is used only inside the app: to show your name and avatar in games, keep score, track achievements and apply your settings. It is never shared with advertisers or used for ad targeting or profiling.</p></div>
+</section>
+<section class="sec" id="s4-where-it-is-stored" aria-labelledby="h-4">
+  <div class="num" aria-hidden="true">4</div>
+  <div class="body"><h2 id="h-4">Where it is stored</h2><p>Everything is stored in the app&#x27;s private storage on your phone. We do not keep a copy on any server, and we never receive your name, stats or matches.</p></div>
+</section>
+<section class="sec" id="s5-nearby-play" aria-labelledby="h-5">
+  <div class="num" aria-hidden="true">5</div>
+  <div class="body"><h2 id="h-5">Nearby play</h2><p>Nearby matches connect phones directly over the same Wi-Fi network or hotspot. Nothing goes over the internet and no server is involved. The connection only accepts devices on your local network, and everything sent between phones is encrypted (a fresh key exchange for each connection, then AES-256-GCM). A new player joins only after the host taps Allow, or by entering the room PIN the host sets.</p><p>What is sent: your display name, avatar, ready status and the moves you make. The other players in the room can see these, so play only with people you trust. Nearby play has no server-side anti-cheat. When you leave the room, the connection ends and nothing is kept on the other phones beyond the finished match in their own history.</p></div>
+</section>
+<section class="sec" id="s6-crash-reports" aria-labelledby="h-6">
+  <div class="num" aria-hidden="true">6</div>
+  <div class="body"><h2 id="h-6">Crash reports</h2><p>If the app crashes on Android, an anonymous crash report is sent to Google Firebase Crashlytics so we can find and fix the bug. A report contains what went wrong in the code (the stack trace), the app version, device model, operating system version, free memory and disk space, whether the app was in the foreground, and a random installation ID that is not linked to you. It never includes your name, avatar, stats, matches, room codes, network addresses or anything you type.</p><p>Crash reports are sent over an encrypted connection and kept by Firebase for up to 90 days. They are not used for advertising and are not shared with anyone else. You can turn them off at any time in Settings › Send crash reports; after that, no reports are sent. Google processes this data under the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy and security terms</a>.</p></div>
+</section>
+<section class="sec" id="s7-advertising" aria-labelledby="h-7">
+  <div class="num" aria-hidden="true">7</div>
+  <div class="body"><h2 id="h-7">Advertising</h2><p>PlayBox is free because it shows ads from Google AdMob. To show ads, limit how often you see them, measure them and prevent fraud, Google may collect your device&#x27;s advertising ID, your IP address, device type and basic information about how you interact with the ads. Google handles this under its own privacy policy; see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites or apps that use its services</a>.</p><p>Where the law requires it (for example in the EEA, the UK, Switzerland and some US states), you are asked for your choice before personalised ads are shown, and you can change it at any time in Settings › Ad privacy choices. You can also reset or delete your advertising ID in your phone&#x27;s settings (Settings › Google › Ads, or Settings › Privacy › Ads).</p><p>Ads are never based on your games, scores or name, which never leave your device. Ads never appear during a match: only on the home and games screens, sometimes between matches, and as an optional reward you choose to watch. Every game works fully without watching an ad.</p></div>
+</section>
+<section class="sec" id="s8-permissions" aria-labelledby="h-8">
+  <div class="num" aria-hidden="true">8</div>
+  <div class="body"><h2 id="h-8">Permissions</h2><p>Internet and network state: to load ads, send crash reports and set up nearby rooms. Wi-Fi multicast: to find nearby rooms on your local network. Advertising ID: used by Google&#x27;s ads SDK as described in Advertising; you can reset or delete it in your phone&#x27;s settings. The app does not ask for your camera, microphone, contacts, location, photos or files.</p></div>
+</section>
+<section class="sec" id="s9-security" aria-labelledby="h-9">
+  <div class="num" aria-hidden="true">9</div>
+  <div class="body"><h2 id="h-9">Security</h2><p>Ads and crash reports use secure (HTTPS) connections, and nearby play is encrypted end to end between the phones in the room. Your data sits in the app&#x27;s private storage and is protected by your device&#x27;s own security, such as the screen lock and device encryption.</p></div>
+</section>
+<section class="sec" id="s10-sharing-and-backups" aria-labelledby="h-10">
+  <div class="num" aria-hidden="true">10</div>
+  <div class="body"><h2 id="h-10">Sharing and backups</h2><p>PlayBox does not sell, rent or share your information with anyone. Google receives only the ad information described in Advertising and the anonymous crash reports described in Crash reports. If your phone&#x27;s own backup feature is on, the operating system may include the app&#x27;s data in your device backup, under your own account and settings.</p></div>
+</section>
+<section class="sec" id="s11-deleting-your-data" aria-labelledby="h-11">
+  <div class="num" aria-hidden="true">11</div>
+  <div class="body"><h2 id="h-11">Deleting your data</h2><p>Settings › Clear local data deletes your name, stats, achievements and history from the device. Uninstalling the app removes everything it stored. To stop crash reports, turn off Settings › Send crash reports; reports already sent are deleted automatically by Firebase within 90 days.</p></div>
+</section>
+<section class="sec" id="s12-children" aria-labelledby="h-12">
+  <div class="num" aria-hidden="true">12</div>
+  <div class="body"><h2 id="h-12">Children</h2><p>PlayBox is a general-audience app and is not directed at children under 13. It does not knowingly collect personal information from anyone, including children.</p></div>
+</section>
+<section class="sec" id="s13-changes-to-this-policy" aria-labelledby="h-13">
+  <div class="num" aria-hidden="true">13</div>
+  <div class="body"><h2 id="h-13">Changes to this policy</h2><p>If we add features such as accounts, online play or analytics in future, this policy will be updated before they are released. The date at the top will change and the new text will appear here.</p></div>
+</section>
+    </div>
+    <div class="contact" role="note" style="margin-top:14px">
+      <h2>Questions about this policy?</h2>
+      <p>Email <a href="mailto:hegdev.official@gmail.com">hegdev.official@gmail.com</a> or open an issue at <a href="https://github.com/hegdev2026/playbox-privacy/issues">github.com/hegdev2026/playbox-privacy/issues</a>, and we will get back to you.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span>PlayBox by Hegdev: offline party, board and arcade games. No account, no server.</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+</body>
+</html>
